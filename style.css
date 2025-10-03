@@ -1,0 +1,24 @@
+
+main{
+    max-width: 1000px;
+    width: 10%;
+    margin: auto;
+}
+header{
+    text-align: center;
+    height: 100px;
+}
+
+.article{
+  
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+
+}
+
+.lampa{
+    border-radius: 80px;
+    height: 90px;
+    width: 90px;
+}
